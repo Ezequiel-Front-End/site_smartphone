@@ -1,0 +1,125 @@
+/* ==========================================================================
+   COLOR PICKER & CUSTOMIZER SECTION
+   ========================================================================== */
+
+.color-customizer-section {
+  padding: 120px 0;
+  background-color: #08080c;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.customizer-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* Studio Phone Showcase */
+.studio-phone-viewport {
+  position: relative;
+  height: 480px;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.05) 0%, transparent 70%);
+  border-radius: 36px;
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8);
+}
+
+.studio-phone-img {
+  max-height: 85%;
+  max-width: 85%;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.7));
+  transition: transform 0.6s var(--ease-out-expo), filter 0.6s ease;
+}
+
+.studio-phone-viewport:hover .studio-phone-img {
+  transform: scale(1.05) rotate(-2deg);
+}
+
+/* Color Accent Dynamic Light Halo */
+.studio-light-halo {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-blue) 0%, transparent 70%);
+  filter: blur(60px);
+  opacity: 0.35;
+  transition: background 0.6s ease, opacity 0.6s ease;
+  pointer-events: none;
+}
+
+/* Customizer Control Panel */
+.customizer-details {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.color-option-list {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 12px;
+}
+
+.color-dot-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  background: transparent;
+  padding: 3px;
+}
+
+.color-dot-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.2);
+}
+
+.color-dot-btn.active {
+  border-color: #ffffff;
+  transform: scale(1.15);
+}
+
+/* Color Variant Swatches */
+.swatch-obsidian { background: linear-gradient(135deg, #18181c, #050505); }
+.swatch-cosmos { background: linear-gradient(135deg, #0050FF, #0a1840); }
+.swatch-silver { background: linear-gradient(135deg, #e0e0e0, #888894); }
+.swatch-teal { background: linear-gradient(135deg, #00D6FF, #004d61); }
+
+.selected-color-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 8px;
+}
+
+.selected-color-desc {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+  .customizer-wrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .studio-phone-viewport {
+    height: 360px;
+  }
+}

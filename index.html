@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smartphone X — Tecnologia que Desaparece. Experiência que Permanece.</title>
+  <meta name="description" content="Landing page cinematográfica ultra premium do Smartphone X. Storytelling interativo em scroll, titânio grau 5, chip Quantum X3 e sistema de câmera inteligente.">
+  <meta name="theme-color" content="#050505">
+
+  <!-- OpenGraph Metadata -->
+  <meta property="og:title" content="Smartphone X — Ultra Premium Flagship">
+  <meta property="og:description" content="Experiência interativa baseada em scroll. Desmonte cinematográfico frame por frame.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero-canvas.css">
+  <link rel="stylesheet" href="css/bento.css">
+  <link rel="stylesheet" href="css/color-picker.css">
+  <link rel="stylesheet" href="css/modals.css">
+</head>
+<body>
+
+  <!-- Ambient Light Radial Gradient -->
+  <div class="ambient-glow" id="globalAmbientGlow"></div>
+
+  <!-- Preloader Screen (Apple Style) -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-ring"></div>
+    <div class="preloader-title">Carregando Experiência Smartphone X</div>
+    <div class="preloader-counter" id="preloaderPercent">0%</div>
+    <div class="preloader-bar-bg">
+      <div class="preloader-bar-fill" id="preloaderFill"></div>
+    </div>
+  </div>
+
+  <!-- Apple-Style Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Left: Logo -->
+      <a href="#" class="nav-brand">
+        Smartphone X
+      </a>
+
+      <!-- Center: Menu Items -->
+      <ul class="nav-links">
+        <li><a href="#overview" class="nav-link active">Overview</a></li>
+        <li><a href="#engenharia" class="nav-link">Engenharia</a></li>
+        <li><a href="#performance" class="nav-link">Performance</a></li>
+        <li><a href="#camera" class="nav-link">Câmera</a></li>
+      </ul>
+
+      <!-- Right: Action Buttons -->
+      <div class="nav-actions">
+        <a href="#" class="nav-btn-buy" data-open-buy>Comprar</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- SECTION 1: HERO CANVAS SCROLL STORYTELLING (~600vh) -->
+    <section class="hero-scroll-container" id="heroScrollContainer">
+
+      <!-- Sticky Fullscreen Canvas -->
+      <div class="hero-canvas-wrapper" id="heroCanvasWrapper">
+        <div class="canvas-ambient-light" id="canvasAmbientLight"></div>
+        
+        <!-- Interactive Canvas showing product disassembly -->
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
+
+        <!-- Scroll hint at bottom -->
+        <div class="scroll-hint-bar" id="scrollHintBar">
+          <div class="scroll-hint-icon"></div>
+          <span>Role para desconstruir</span>
+        </div>
+      </div>
+
+      <!-- Pinned Storytelling Text Overlays (Flanking the sides to leave the center 100% visible) -->
+      <div class="hero-storytelling-layer">
+
+        <!-- STAGE 1: HERO (0 - 15%) -->
+        <div class="story-card center-hero active" id="storyHero">
+          <h1 class="story-headline text-gradient">Smartphone X</h1>
+          <p class="story-subheadline">Tecnologia que desaparece. Experiência que permanece.<br>Desenvolvido para velocidade, precisão e elegância.</p>
+        </div>
+
+        <!-- STAGE 2: ENGENHARIA (15 - 40%) -->
+        <div class="story-card left-side" id="storyEngenharia">
+          <div class="telemetry-card">
+            <div class="badge">Arquitetura Interna</div>
+            <h2 class="story-headline text-gradient-blue" style="font-size: 1.8rem; margin-bottom: 8px;">Precisão em cada detalhe.</h2>
+            <p class="story-subheadline" style="font-size: 0.95rem;">Cada componente foi projetado para desempenho máximo.</p>
+            <p class="story-body" style="font-size: 0.85rem;">Design interno otimizado milimetricamente para dissipação térmica e eficiência.</p>
+            
+            <div class="telemetry-grid">
+              <div>
+                <div class="telemetry-item-val">0.01mm</div>
+                <div class="telemetry-item-lbl">Tolerância Usinada</div>
+              </div>
+              <div>
+                <div class="telemetry-item-val">Titânio 5</div>
+                <div class="telemetry-item-lbl">Exoframe Unibody</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STAGE 3: PERFORMANCE (40 - 65%) -->
+        <div class="story-card right-side" id="storyPerformance">
+          <div class="telemetry-card">
+            <div class="badge">Quantum X3 Neural Core</div>
+            <h2 class="story-headline text-gradient-blue" style="font-size: 1.8rem; margin-bottom: 8px;">Performance adaptativa.</h2>
+            
+            <ul class="story-bullets">
+              <li class="story-bullet-item">
+                <div class="story-bullet-icon">⚡</div>
+                <div>Processamento em tempo real (100 TFLOPS)</div>
+              </li>
+              <li class="story-bullet-item">
+                <div class="story-bullet-icon">⚡</div>
+                <div>Resposta instantânea (120Hz LTPO 4.0)</div>
+              </li>
+              <li class="story-bullet-item">
+                <div class="story-bullet-icon">⚡</div>
+                <div>Eficiência energética avançada</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- STAGE 4: CÂMERA & SISTEMA (65 - 85%) -->
+        <div class="story-card left-side" id="storyCamera">
+          <div class="telemetry-card">
+            <div class="badge">Optronis Quad-Lens</div>
+            <h2 class="story-headline text-gradient" style="font-size: 1.8rem; margin-bottom: 8px;">Capture mais do que imagens.</h2>
+            <p class="story-subheadline" style="font-size: 0.95rem;">Sistema de câmeras inteligente com processamento neural.</p>
+            <p class="story-body" style="font-size: 0.85rem;">Cada detalhe com mais nitidez, profundidade e precisão cromática.</p>
+          </div>
+        </div>
+
+        <!-- STAGE 5: FINAL + CTA (85 - 100%) -->
+        <div class="story-card center-bottom" id="storyFinal">
+          <div class="badge">O Futuro Na Sua Mão</div>
+          <h2 class="story-headline text-gradient" style="font-size: 2.2rem; margin-bottom: 8px;">Tudo o que você precisa. Nada além disso.</h2>
+          <p class="story-subheadline">Simples. Poderoso. Essencial.</p>
+          
+          <div class="story-cta-group">
+            <a href="#bento" class="btn btn-primary">Explorar agora</a>
+            <button class="btn btn-secondary" data-open-specs>Ver especificações</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 2: BENTO GRID OF INNOVATIONS -->
+    <section class="bento-section" id="bento">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="badge">Engenharia Sem Concessões</div>
+          <h2 class="section-title text-gradient">Inovação em cada camada.</h2>
+          <p class="section-subtitle">Descubra os avanços tecnológicos que tornam o Smartphone X o dispositivo mais sofisticado já criado.</p>
+        </div>
+
+        <div class="bento-grid">
+
+          <!-- Card 1: Quantum Chip (Span 8) -->
+          <div class="bento-card col-span-8">
+            <div>
+              <div class="bento-tag">Processador</div>
+              <h3 class="bento-title">Quantum Core X3 Bionic</h3>
+              <p class="bento-desc">Arquitetura de 3 nanômetros com 16 núcleos de computação neural. Executa modelos de IA locais instantaneamente sem dependência de nuvem.</p>
+            </div>
+            
+            <div class="chip-visual-container">
+              <div class="circuit-lines"></div>
+              <div class="quantum-chip">
+                <div class="quantum-chip-logo">QX3</div>
+                <div class="quantum-chip-sub">NEURAL CORE</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Stat (Span 4) -->
+          <div class="bento-card col-span-4">
+            <div>
+              <div class="bento-tag">Velocidade</div>
+              <h3 class="bento-title">Frequência Máxima</h3>
+              <div class="stat-highlight-val">4.2 GHz</div>
+              <p class="bento-desc">Abertura de aplicativos 60% mais rápida com memória LPDDR5X unificada.</p>
+            </div>
+          </div>
+
+          <!-- Card 3: Display (Span 6) -->
+          <div class="bento-card col-span-6" id="bentoDisplayCard">
+            <div>
+              <div class="bento-tag">Tela</div>
+              <h3 class="bento-title">Super Retina XDR OLED</h3>
+              <p class="bento-desc">Brilho de pico impressionante de 3.000 nits com tecnologia Dolby Vision e suporte para ProMotion 1 a 120Hz.</p>
+            </div>
+
+            <div class="display-demo-slider">
+              <div class="slider-label">
+                <span>Brilho de Pico</span>
+                <span id="brightnessValue" style="color: var(--accent-cyan); font-weight:700;">2000 nits</span>
+              </div>
+              <input type="range" min="500" max="3000" value="2000" class="custom-range-slider" id="brightnessSlider">
+            </div>
+          </div>
+
+          <!-- Card 4: Battery (Span 6) -->
+          <div class="bento-card col-span-6">
+            <div>
+              <div class="bento-tag">Autonomia</div>
+              <h3 class="bento-title">Bateria Grafeno 5.200mAh</h3>
+              <p class="bento-desc">Até 48 horas de uso contínuo. Recarga ultra rápida HyperCharge de 100W atinge 80% em apenas 15 minutos.</p>
+            </div>
+
+            <div class="battery-indicator-bar">
+              <div class="battery-fill"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE COLOR CUSTOMIZER -->
+    <section class="color-customizer-section" id="customizer">
+      <div class="container">
+        
+        <div class="customizer-wrapper">
+          
+          <!-- Viewport with phone presentation -->
+          <div class="studio-phone-viewport">
+            <div class="studio-light-halo" id="studioLightHalo"></div>
+            <!-- Canvas snapshot preview / image fallback -->
+            <img src="imagens/ezgif-frame-001.jpg" alt="Smartphone X Studio Preview" class="studio-phone-img" id="studioPhoneImg">
+          </div>
+
+          <!-- Control panel -->
+          <div class="customizer-details">
+            <div class="badge">Estúdio de Cores</div>
+            <h2 class="section-title text-gradient" style="font-size: 2.5rem;">Escolha seu acabamento.</h2>
+            <p class="story-body">Estrutura em titânio usinado de alta densidade com vidro traseiro de cristal fosco anodizado.</p>
+
+            <div class="color-option-list">
+              <button class="color-dot-btn active" data-color="obsidian" title="Titanium Obsidian">
+                <div class="color-dot-inner swatch-obsidian"></div>
+              </button>
+              <button class="color-dot-btn" data-color="cosmos" title="Deep Cosmos Blue">
+                <div class="color-dot-inner swatch-cosmos"></div>
+              </button>
+              <button class="color-dot-btn" data-color="silver" title="Starlight Silver">
+                <div class="color-dot-inner swatch-silver"></div>
+              </button>
+              <button class="color-dot-btn" data-color="teal" title="Cyber Teal">
+                <div class="color-dot-inner swatch-teal"></div>
+              </button>
+            </div>
+
+            <div>
+              <div class="selected-color-title" id="selectedColorTitle">Titanium Obsidian</div>
+              <p class="selected-color-desc" id="selectedColorDesc">Acabamento em titânio fosco profundo com reflexos grafite ultra elegantes.</p>
+            </div>
+
+            <div style="margin-top: 16px;">
+              <button class="btn btn-primary" data-open-buy>Garantir o Seu — R$ 8.999</button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- TECH SPECS DRAWER / MODAL -->
+  <div class="modal-overlay" id="specsModal">
+    <div class="modal-content">
+      <button class="modal-close-btn" data-close-modal aria-label="Fechar">&times;</button>
+      
+      <div class="modal-header">
+        <div class="badge">Ficha Técnica Completa</div>
+        <h2 class="modal-title text-gradient">Especificações do Smartphone X</h2>
+        <p class="modal-subtitle">Tecnologia avançada projetada nos mínimos detalhes.</p>
+      </div>
+
+      <div class="specs-table">
+        <div class="specs-row">
+          <div class="specs-row-title">Tela</div>
+          <div class="specs-row-value">6.8” Super Retina XDR OLED, 120Hz LTPO 4.0, 3000 nits, Ceramic Shield Gen 2.</div>
+        </div>
+        <div class="specs-row">
+          <div class="specs-row-title">Processador</div>
+          <div class="specs-row-value">Quantum Core X3 Bionic (3nm), NPU Neural de 16 núcleos, GPU de 12 núcleos com Ray Tracing por Hardware.</div>
+        </div>
+        <div class="specs-row">
+          <div class="specs-row-title">Câmeras</div>
+          <div class="specs-row-value">Principal 200MP f/1.4 OIS + Ultra-Wide 50MP + Telefoto Periscópica 50MP 10x Zoom Óptico + LiDAR 3D Sensor.</div>
+        </div>
+        <div class="specs-row">
+          <div class="specs-row-title">Bateria & Carga</div>
+          <div class="specs-row-value">5.200 mAh Grafeno Dual-Cell, 100W HyperCharge com fio, 50W MagSafe sem fio.</div>
+        </div>
+        <div class="specs-row">
+          <div class="specs-row-title">Construção</div>
+          <div class="specs-row-value">Estrutura em Titânio Grau 5 usinado em CNC, Vidro Traseiro Matte, Resistência à água IP68 (6m por 30min).</div>
+        </div>
+        <div class="specs-row">
+          <div class="specs-row-title">Conectividade</div>
+          <div class="specs-row-value">5G Sub-6 & mmWave, Wi-Fi 7 Tri-Band, Bluetooth 5.4, Chip U2 Ultra Wideband, Conexão Satelital de Emergência.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BUY / CHECKOUT MODAL -->
+  <div class="modal-overlay" id="buyModal">
+    <div class="modal-content">
+      <button class="modal-close-btn" data-close-modal aria-label="Fechar">&times;</button>
+      
+      <div class="modal-header">
+        <div class="badge">Configurador Oficial</div>
+        <h2 class="modal-title text-gradient">Adquirir Smartphone X</h2>
+        <p class="modal-subtitle">Selecione seu armazenamento e conclua seu pedido com frete grátis.</p>
+      </div>
+
+      <div class="buy-config-group">
+        <div class="buy-config-label">Capacidade de Armazenamento</div>
+        <div class="storage-grid">
+          <div class="storage-card selected" data-price="8.999">
+            <div class="storage-size">256 GB</div>
+            <div class="storage-price">R$ 8.999</div>
+          </div>
+          <div class="storage-card" data-price="9.999">
+            <div class="storage-size">512 GB</div>
+            <div class="storage-price">R$ 9.999</div>
+          </div>
+          <div class="storage-card" data-price="11.999">
+            <div class="storage-size">1 TB</div>
+            <div class="storage-price">R$ 11.999</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="checkout-summary">
+        <div>
+          <div style="font-size:0.85rem; color: var(--text-secondary);">Valor Total (À vista com 10% desc)</div>
+          <div class="total-price-val" id="totalPriceVal">R$ 8.999</div>
+        </div>
+        <button class="btn btn-primary" onclick="alert('Obrigado pelo seu interesse! Compra efetuada com sucesso no ambiente demonstrativo Smartphone X.')">Finalizar Pedido</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer style="background-color: #030304; border-top: 1px solid var(--border-subtle); padding: 80px 0 40px 0;">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; padding-bottom: 40px; border-bottom: 1px solid var(--border-subtle);">
+        <a href="#" class="nav-brand">
+          <div class="nav-brand-symbol">X</div>
+          Smartphone <span>X</span>
+        </a>
+        <div style="display: flex; gap: 32px; font-size: 0.9rem; color: var(--text-secondary);">
+          <a href="#overview" style="color: inherit; text-decoration: none;">Overview</a>
+          <a href="#engenharia" style="color: inherit; text-decoration: none;">Engenharia</a>
+          <a href="#performance" style="color: inherit; text-decoration: none;">Performance</a>
+          <a href="#camera" style="color: inherit; text-decoration: none;">Câmera</a>
+          <a href="#" data-open-specs style="color: inherit; text-decoration: none;">Especificações</a>
+        </div>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 32px; font-size: 0.8rem; color: var(--text-tertiary);">
+        <p>© 2026 Smartphone X Inc. Todos os direitos reservados. Design estilo Apple Awwwards Experience.</p>
+        <p>Desenvolvido com tecnologia de Canvas HTML5 & Smooth Lerped Scroll Engine.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/frame-loader.js"></script>
+  <script src="js/canvas-scroller.js"></script>
+  <script src="js/storytelling.js"></script>
+  <script src="js/bento-interactions.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
